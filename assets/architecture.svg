@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="346" viewBox="0 0 860 346" role="img" aria-labelledby="title desc"><title id="title">Three representations of image evidence</title><desc id="desc">Checkerboard coordinates, circle-center votes and spatial label support lead to different image-space tests.</desc>
+<rect x="0" y="0" width="860" height="346" rx="0" fill="#fafaf6" stroke="none"/>
+<path d="M26,68 L834,68" fill="none" stroke="#c6d4d2" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="26" y="45" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="650" fill="#172d35" text-anchor="start">Three representations of image evidence</text>
+<path d="M287,92 L287,317" fill="none" stroke="#c6d4d2" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M566,92 L566,317" fill="none" stroke="#c6d4d2" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="28" y="110" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="650" fill="#172d35" text-anchor="start">Camera geometry</text>
+<text x="305" y="110" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="650" fill="#172d35" text-anchor="start">Circle voting</text>
+<text x="585" y="110" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="650" fill="#172d35" text-anchor="start">Region labels</text>
+<polygon points="57,142 80,140 85,155 62,157" fill="#718c93"/>
+<polygon points="67,172 90,170 95,185 72,187" fill="#718c93"/>
+<polygon points="77,202 100,200 105,215 82,217" fill="#718c93"/>
+<polygon points="85,155 108,153 113,168 90,170" fill="#718c93"/>
+<polygon points="95,185 118,183 123,198 100,200" fill="#718c93"/>
+<polygon points="103,138 126,136 131,151 108,153" fill="#718c93"/>
+<polygon points="113,168 136,166 141,181 118,183" fill="#718c93"/>
+<polygon points="123,198 146,196 151,211 128,213" fill="#718c93"/>
+<polygon points="131,151 154,149 159,164 136,166" fill="#718c93"/>
+<polygon points="141,181 164,179 169,194 146,196" fill="#718c93"/>
+<polygon points="149,134 172,132 177,147 154,149" fill="#718c93"/>
+<polygon points="159,164 182,162 187,177 164,179" fill="#718c93"/>
+<polygon points="169,194 192,192 197,207 174,209" fill="#718c93"/>
+<polygon points="177,147 200,145 205,160 182,162" fill="#718c93"/>
+<polygon points="187,177 210,175 215,190 192,192" fill="#718c93"/>
+<circle cx="85" cy="155" r="2.7" fill="#a84025" stroke="none" stroke-width="1"/>
+<circle cx="90" cy="170" r="2.7" fill="#a84025" stroke="none" stroke-width="1"/>
+<circle cx="95" cy="185" r="2.7" fill="#a84025" stroke="none" stroke-width="1"/>
+<circle cx="100" cy="200" r="2.7" fill="#a84025" stroke="none" stroke-width="1"/>
+<circle cx="108" cy="153" r="2.7" fill="#a84025" stroke="none" stroke-width="1"/>
+<circle cx="113" cy="168" r="2.7" fill="#a84025" stroke="none" stroke-width="1"/>
+<circle cx="118" cy="183" r="2.7" fill="#a84025" stroke="none" stroke-width="1"/>
+<circle cx="123" cy="198" r="2.7" fill="#a84025" stroke="none" stroke-width="1"/>
+<circle cx="131" cy="151" r="2.7" fill="#a84025" stroke="none" stroke-width="1"/>
+<circle cx="136" cy="166" r="2.7" fill="#a84025" stroke="none" stroke-width="1"/>
+<circle cx="141" cy="181" r="2.7" fill="#a84025" stroke="none" stroke-width="1"/>
+<circle cx="146" cy="196" r="2.7" fill="#a84025" stroke="none" stroke-width="1"/>
+<circle cx="154" cy="149" r="2.7" fill="#a84025" stroke="none" stroke-width="1"/>
+<circle cx="159" cy="164" r="2.7" fill="#a84025" stroke="none" stroke-width="1"/>
+<circle cx="164" cy="179" r="2.7" fill="#a84025" stroke="none" stroke-width="1"/>
+<circle cx="169" cy="194" r="2.7" fill="#a84025" stroke="none" stroke-width="1"/>
+<circle cx="177" cy="147" r="2.7" fill="#a84025" stroke="none" stroke-width="1"/>
+<circle cx="182" cy="162" r="2.7" fill="#a84025" stroke="none" stroke-width="1"/>
+<circle cx="187" cy="177" r="2.7" fill="#a84025" stroke="none" stroke-width="1"/>
+<circle cx="192" cy="192" r="2.7" fill="#a84025" stroke="none" stroke-width="1"/>
+<circle cx="459.0" cy="174.0" r="33" fill="none" stroke="#9ab5be" stroke-width="1.2"/>
+<circle cx="459.0" cy="174.0" r="3.4" fill="#28558a" stroke="none" stroke-width="1"/>
+<circle cx="409.62576588070203" cy="202.65108125370523" r="33" fill="none" stroke="#9ab5be" stroke-width="1.2"/>
+<circle cx="409.62576588070203" cy="202.65108125370523" r="3.4" fill="#28558a" stroke="none" stroke-width="1"/>
+<circle cx="409.53458660811737" cy="145.40122097301332" r="33" fill="none" stroke="#9ab5be" stroke-width="1.2"/>
+<circle cx="409.53458660811737" cy="145.40122097301332" r="3.4" fill="#28558a" stroke="none" stroke-width="1"/>
+<circle cx="426" cy="174" r="33" fill="none" stroke="#28558a" stroke-width="1.8"/>
+<circle cx="426" cy="174" r="4.3" fill="#a84025" stroke="none" stroke-width="1"/>
+<rect x="613" y="129" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="632" y="129" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="651" y="129" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="670" y="129" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="689" y="129" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="708" y="129" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="727" y="129" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="746" y="129" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="765" y="129" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="613" y="144" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="632" y="144" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="651" y="144" width="17" height="13" rx="1" fill="#28558a" stroke="none"/>
+<rect x="670" y="144" width="17" height="13" rx="1" fill="#28558a" stroke="none"/>
+<rect x="689" y="144" width="17" height="13" rx="1" fill="#28558a" stroke="none"/>
+<rect x="708" y="144" width="17" height="13" rx="1" fill="#28558a" stroke="none"/>
+<rect x="727" y="144" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="746" y="144" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="765" y="144" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="613" y="159" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="632" y="159" width="17" height="13" rx="1" fill="#28558a" stroke="none"/>
+<rect x="651" y="159" width="17" height="13" rx="1" fill="#28558a" stroke="none"/>
+<rect x="670" y="159" width="17" height="13" rx="1" fill="#28558a" stroke="none"/>
+<rect x="689" y="159" width="17" height="13" rx="1" fill="#28558a" stroke="none"/>
+<rect x="708" y="159" width="17" height="13" rx="1" fill="#28558a" stroke="none"/>
+<rect x="727" y="159" width="17" height="13" rx="1" fill="#28558a" stroke="none"/>
+<rect x="746" y="159" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="765" y="159" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="613" y="174" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="632" y="174" width="17" height="13" rx="1" fill="#28558a" stroke="none"/>
+<rect x="651" y="174" width="17" height="13" rx="1" fill="#28558a" stroke="none"/>
+<rect x="670" y="174" width="17" height="13" rx="1" fill="#28558a" stroke="none"/>
+<rect x="689" y="174" width="17" height="13" rx="1" fill="#28558a" stroke="none"/>
+<rect x="708" y="174" width="17" height="13" rx="1" fill="#28558a" stroke="none"/>
+<rect x="727" y="174" width="17" height="13" rx="1" fill="#28558a" stroke="none"/>
+<rect x="746" y="174" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="765" y="174" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="613" y="189" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="632" y="189" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="651" y="189" width="17" height="13" rx="1" fill="#28558a" stroke="none"/>
+<rect x="670" y="189" width="17" height="13" rx="1" fill="#28558a" stroke="none"/>
+<rect x="689" y="189" width="17" height="13" rx="1" fill="#28558a" stroke="none"/>
+<rect x="708" y="189" width="17" height="13" rx="1" fill="#28558a" stroke="none"/>
+<rect x="727" y="189" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="746" y="189" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="765" y="189" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="613" y="204" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="632" y="204" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="651" y="204" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="670" y="204" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="689" y="204" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="708" y="204" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="727" y="204" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="746" y="204" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="765" y="204" width="17" height="13" rx="1" fill="#d5dfdb" stroke="none"/>
+<rect x="666" y="150" width="64" height="50" rx="3" fill="none" stroke="#a84025"/>
+<text x="28" y="252" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#08685f" text-anchor="start">Fit shared intrinsics</text>
+<text x="28" y="280" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#46616a" text-anchor="start">Known corners in 20 views</text>
+<text x="28" y="303" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#46616a" text-anchor="start">Check where they reproject.</text>
+<text x="305" y="252" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#08685f" text-anchor="start">Accumulate votes</text>
+<text x="305" y="280" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#46616a" text-anchor="start">Candidate center and radius</text>
+<text x="305" y="303" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#46616a" text-anchor="start">Overlay the strongest circles.</text>
+<text x="585" y="252" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#08685f" text-anchor="start">Update confidence</text>
+<text x="585" y="280" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#46616a" text-anchor="start">Gradient labels + neighbors</text>
+<text x="585" y="303" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#46616a" text-anchor="start">Read the winning label per pixel.</text>
+</svg>
